@@ -1,34 +1,24 @@
 # GIF Mood Diary
 
-A Flutter app for logging daily moods, each paired with a GIF, using the Provider package for state management.
+A Flutter mood diary app where you log your daily mood and it records a GIF reaction alongside it. Built using the Provider state management pattern.
 
 ## What It Does
 
-Select a mood from a list, attach a matching GIF, and build a simple visual diary of how you've been feeling over time — all stored in app state via `ChangeNotifierProvider`.
+- Log a mood entry with a text description
+- Browse and select a GIF to represent your mood (via a select page)
+- View a scrollable list of past mood entries with their GIFs
+- Uses Provider for reactive state management across pages
 
 ## Tech Stack
 
-- Flutter / Dart
-- Provider (state management)
-
-## Project Structure
-
-```
-lib/
-├── main.dart        # App entry point and home page
-├── provider.dart     # MoodProvider — state management
-└── selectpage.dart   # Mood + GIF selection screen
-```
+Flutter · Dart · Provider
 
 ## Running the App
 
 ```bash
-git clone https://github.com/kanenites/gifapp.git
-cd gifapp
 flutter pub get
 flutter run
 ```
 
 ---
-
-*Built under Kunal's Lab.*
+*Kunal's Lab — AI & ML Systems*
