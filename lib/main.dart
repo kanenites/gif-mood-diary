@@ -28,6 +28,10 @@ class MoodDiaryHomePage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
+        leading: Padding(
+          padding: const EdgeInsets.all(8.0),
+          child: Image.asset('images/branding/kunals_lab_logo.png'),
+        ),
         title: Text('GIF Mood Diary'),
       ),
       body: Column(
